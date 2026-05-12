@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'Andada Pro';
+    src: url('AndadaPro-Regular.eot');
+    src: local('Andada Pro Regular'), local('AndadaPro-Regular'),
+        url('AndadaPro-Regular.eot?#iefix') format('embedded-opentype'),
+        url('AndadaPro-Regular.woff2') format('woff2'),
+        url('AndadaPro-Regular.woff') format('woff'),
+        url('AndadaPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Andada Pro';
+    src: url('AndadaPro-Italic.eot');
+    src: local('Andada Pro Italic'), local('AndadaPro-Italic'),
+        url('AndadaPro-Italic.eot?#iefix') format('embedded-opentype'),
+        url('AndadaPro-Italic.woff2') format('woff2'),
+        url('AndadaPro-Italic.woff') format('woff'),
+        url('AndadaPro-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
